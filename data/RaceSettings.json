@@ -27,7 +27,6 @@
       "Yttakin": 1750.0,
       "Highmate": 1750.0,
       "Starjack": 1750.0,
-      "BS_FrostJotunInBlue": 1750.0,
       "AG_Fleetkind": 3500.0,
       "AG_Helixien": 1750.0,
       "AG_Animusen": 1750.0,
@@ -55,26 +54,25 @@
       "Yttakin": true,
       "Highmate": true,
       "Starjack": true,
-      "BS_FrostJotunInBlue": false,
-      "AG_Fleetkind": false,
-      "AG_Helixien": false,
-      "AG_Animusen": false,
-      "AG_Lapis": false,
-      "AG_Wretch": false,
-      "AG_Taukai": false,
-      "AG_Hiveling": false,
-      "AG_MindDevourer": false,
-      "AG_Efreet": false,
-      "AG_Drakonori": false,
-      "AG_Nereid": false,
-      "AG_Forsaken": false,
-      "AG_RandomCustom": false
+      "AG_Fleetkind": true,
+      "AG_Helixien": true,
+      "AG_Animusen": true,
+      "AG_Lapis": true,
+      "AG_Wretch": true,
+      "AG_Taukai": true,
+      "AG_Hiveling": true,
+      "AG_MindDevourer": true,
+      "AG_Efreet": true,
+      "AG_Drakonori": true,
+      "AG_Nereid": true,
+      "AG_Forsaken": true,
+      "AG_RandomCustom": true
     }
   },
   "BS_Centaur": {
     "DisplayName": "centauroid",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -146,7 +144,7 @@
   "BS_HumanFouramed": {
     "DisplayName": "Four Armed Human",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -218,7 +216,7 @@
   "BS_Naga": {
     "DisplayName": "snake-person",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -290,7 +288,7 @@
   "BS_Marlith": {
     "DisplayName": "six-armed snake-person",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -362,7 +360,7 @@
   "BS_UrbMech": {
     "DisplayName": "mech",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -434,7 +432,7 @@
   "BS_SixArmedHuman": {
     "DisplayName": "Six Armed Human",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -506,7 +504,7 @@
   "BS_SpiderPersonRace": {
     "DisplayName": "spider-person",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -578,7 +576,7 @@
   "BS_HumanoidWithTail": {
     "DisplayName": "tailed humanoid",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -650,7 +648,7 @@
   "BS_HumanoidWithWings": {
     "DisplayName": "winged humanoid",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -722,7 +720,7 @@
   "BS_JustAHead": {
     "DisplayName": "disembodied head",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -794,7 +792,7 @@
   "OG_Abhuman_Beastman": {
     "DisplayName": "beastman",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -866,7 +864,7 @@
   "OG_Human_Mechanicus": {
     "DisplayName": "human (Mechanicus)",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -938,7 +936,7 @@
   "OG_Abhuman_Ogryn": {
     "DisplayName": "ogryn",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1010,7 +1008,7 @@
   "OG_Abhuman_Ratlin": {
     "DisplayName": "ratling",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1082,7 +1080,7 @@
   "OG_Alien_Kroot": {
     "DisplayName": "Kroot",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1154,7 +1152,7 @@
   "OG_Alien_Tau": {
     "DisplayName": "Tau",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1226,7 +1224,7 @@
   "OG_Alien_Vespid": {
     "DisplayName": "Vespid",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1298,7 +1296,7 @@
   "OG_Alien_Grot": {
     "DisplayName": "Grot",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1370,7 +1368,7 @@
   "OG_Alien_Ork": {
     "DisplayName": "Ork",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1442,7 +1440,7 @@
   "OG_Alien_DarkEldar": {
     "DisplayName": "Dark Eldar",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1514,7 +1512,7 @@
   "OG_Alien_Eldar": {
     "DisplayName": "Eldar",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1586,7 +1584,7 @@
   "OG_Eldar_Wraithguard_Race": {
     "DisplayName": "Wraithguard",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2000,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1658,7 +1656,7 @@
   "BS_GluttonRace": {
     "DisplayName": "glutton",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1730,7 +1728,7 @@
   "BS_InsectoidHumanoid_FourArmed": {
     "DisplayName": "insect-like humanoid",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1802,7 +1800,7 @@
   "G_CentaurFourArm": {
     "DisplayName": "Centauroid with four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1874,7 +1872,7 @@
   "G_CentaurFourArmWinged": {
     "DisplayName": "Centauroid with four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -1946,7 +1944,7 @@
   "G_CentaurSixArm": {
     "DisplayName": "Centauroid with six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2018,7 +2016,7 @@
   "G_CentaurSixArmWinged": {
     "DisplayName": "Centauroid with six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2090,7 +2088,7 @@
   "G_CentaurWinged": {
     "DisplayName": "Centauroid with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2162,7 +2160,7 @@
   "G_SnekFourArm": {
     "DisplayName": "Serpent-like with four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2234,7 +2232,7 @@
   "G_SnekFourArmWinged": {
     "DisplayName": "Serpent-like with four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2306,7 +2304,7 @@
   "G_SnekSixArm": {
     "DisplayName": "Serpent-like with six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2378,7 +2376,7 @@
   "G_SnekSixArmWinged": {
     "DisplayName": "Serpent-like with six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2450,7 +2448,7 @@
   "G_SnekWinged": {
     "DisplayName": "Serpent-like with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2522,7 +2520,7 @@
   "G_SpooderFourArm": {
     "DisplayName": "Spider-like with four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2594,7 +2592,7 @@
   "G_SpooderFourArmWinged": {
     "DisplayName": "Spider-like with four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2666,7 +2664,7 @@
   "G_SpooderSixArm": {
     "DisplayName": "Spider-like with six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2738,7 +2736,7 @@
   "G_SpooderSixArmWinged": {
     "DisplayName": "Spider-like with six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2810,7 +2808,7 @@
   "G_SpooderWinged": {
     "DisplayName": "Spider-like with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2882,7 +2880,7 @@
   "G_FourArmTailed": {
     "DisplayName": "Four-armed humanlike with a tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -2954,7 +2952,7 @@
   "G_FourArmTailedWinged": {
     "DisplayName": "Four-armed humanlike with a tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3026,7 +3024,7 @@
   "G_FourArmWinged": {
     "DisplayName": "Four-armed humanlike with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3098,7 +3096,7 @@
   "G_SixArmTailed": {
     "DisplayName": "Six-armed humanlike with a tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3170,7 +3168,7 @@
   "G_SixArmTailedWinged": {
     "DisplayName": "Six-armed humanlike with a tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3242,7 +3240,7 @@
   "G_SixArmWinged": {
     "DisplayName": "Six-armed humanlike with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3314,7 +3312,7 @@
   "G_TailedWinged": {
     "DisplayName": "Tailed humanlike with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3386,7 +3384,7 @@
   "M_MechaCentaurFourArm": {
     "DisplayName": "Mech with four legs and four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3458,7 +3456,7 @@
   "M_MechaCentaurFourArmWinged": {
     "DisplayName": "Mech with four legs and four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3530,7 +3528,7 @@
   "M_MechaCentaurSixArm": {
     "DisplayName": "Mech with four legs and six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3602,7 +3600,7 @@
   "M_MechaCentaurSixArmWinged": {
     "DisplayName": "Mech with four legs and six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3674,7 +3672,7 @@
   "M_MechaCentaurWinged": {
     "DisplayName": "Mech with four legs and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3746,7 +3744,7 @@
   "M_MechaSnekFourArm": {
     "DisplayName": "Mech with serpent-like tail and four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3818,7 +3816,7 @@
   "M_MechaSnekFourArmWinged": {
     "DisplayName": "Mech with serpent-like tail and four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3890,7 +3888,7 @@
   "M_MechaSnekSixArm": {
     "DisplayName": "Mech with serpent-like tail and six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -3962,7 +3960,7 @@
   "M_MechaSnekSixArmWinged": {
     "DisplayName": "Mech with serpent-like tail and six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4034,7 +4032,7 @@
   "M_MechaSnekWinged": {
     "DisplayName": "Mech with serpent-like tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4106,7 +4104,7 @@
   "M_MechaSpooderFourArm": {
     "DisplayName": "Mech with spider-like abdomen and four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4178,7 +4176,7 @@
   "M_MechaSpooderFourArmWinged": {
     "DisplayName": "Mech with spider-like abdomen and four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4250,7 +4248,7 @@
   "M_MechaSpooderSixArm": {
     "DisplayName": "Mech with spider-like abdomen and six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4322,7 +4320,7 @@
   "M_MechaSpooderSixArmWinged": {
     "DisplayName": "Mech with spider-like abdomen and six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4394,7 +4392,7 @@
   "M_MechaSpooderWinged": {
     "DisplayName": "Mech with spider-like abdomen and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4466,7 +4464,7 @@
   "M_MechaFourArmTailed": {
     "DisplayName": "Mech with four arms and a tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4538,7 +4536,7 @@
   "M_MechaFourArmTailedWinged": {
     "DisplayName": "Mech with four arms and a tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4610,7 +4608,7 @@
   "M_MechaFourArmWinged": {
     "DisplayName": "Mech with four arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4682,7 +4680,7 @@
   "M_MechaSixArmTailed": {
     "DisplayName": "Mech with six arms and a tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4754,7 +4752,7 @@
   "M_MechaSixArmTailedWinged": {
     "DisplayName": "Mech with six arms and a tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4826,7 +4824,7 @@
   "M_MechaSixArmWinged": {
     "DisplayName": "Mech with six arms and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4898,7 +4896,7 @@
   "M_MechaTailedWinged": {
     "DisplayName": "Mech with a tail and wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -4970,7 +4968,7 @@
   "M_MechaCentaur": {
     "DisplayName": "Mech with four legs",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5042,7 +5040,7 @@
   "M_MechaSnek": {
     "DisplayName": "Mech with serpent-like tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5114,7 +5112,7 @@
   "M_MechaSpooder": {
     "DisplayName": "Mech with spider-like abdomen",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5186,7 +5184,7 @@
   "M_MechaFourArm": {
     "DisplayName": "Mech with four arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5258,7 +5256,7 @@
   "M_MechaSixArm": {
     "DisplayName": "Mech with six arms",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5330,7 +5328,7 @@
   "M_MechaTailed": {
     "DisplayName": "Mech with a tail",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5402,7 +5400,7 @@
   "M_MechaWinged": {
     "DisplayName": "Mech with wings",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 2500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5474,7 +5472,7 @@
   "AstarteAdaptusCore": {
     "DisplayName": "AstarteAdaptusCore (HAR)",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1750,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5546,7 +5544,7 @@
   "AstarteSpaceMarine": {
     "DisplayName": "Astarte Space Marine (HAR)",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 17500,
     "MinAge": 16,
     "MaxAge": 65,
@@ -5618,7 +5616,7 @@
   "AdaptusCustodes": {
     "DisplayName": "Astarte Custodes",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 50750,
     "MinAge": 16,
     "MaxAge": 65,
