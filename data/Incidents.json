@@ -24,8 +24,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ManhunterAmbush": {
     "DefName": "ManhunterAmbush",
@@ -52,8 +52,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CaravanMeeting": {
     "DefName": "CaravanMeeting",
@@ -80,8 +80,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CaravanDemand": {
     "DefName": "CaravanDemand",
@@ -108,8 +108,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_Flu": {
     "DefName": "Disease_Flu",
@@ -136,8 +136,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_Plague": {
     "DefName": "Disease_Plague",
@@ -164,8 +164,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_Malaria": {
     "DefName": "Disease_Malaria",
@@ -192,8 +192,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_SleepingSickness": {
     "DefName": "Disease_SleepingSickness",
@@ -220,8 +220,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_FibrousMechanites": {
     "DefName": "Disease_FibrousMechanites",
@@ -248,8 +248,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_SensoryMechanites": {
     "DefName": "Disease_SensoryMechanites",
@@ -276,8 +276,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_GutWorms": {
     "DefName": "Disease_GutWorms",
@@ -304,8 +304,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_MuscleParasites": {
     "DefName": "Disease_MuscleParasites",
@@ -332,8 +332,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_AnimalFlu": {
     "DefName": "Disease_AnimalFlu",
@@ -360,8 +360,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_AnimalPlague": {
     "DefName": "Disease_AnimalPlague",
@@ -388,8 +388,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_OrganDecay": {
     "DefName": "Disease_OrganDecay",
@@ -416,8 +416,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ResourcePodCrash": {
     "DefName": "ResourcePodCrash",
@@ -444,8 +444,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicSoothe": {
     "DefName": "PsychicSoothe",
@@ -472,8 +472,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SelfTame": {
     "DefName": "SelfTame",
@@ -500,8 +500,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "AmbrosiaSprout": {
     "DefName": "AmbrosiaSprout",
@@ -528,8 +528,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "FarmAnimalsWanderIn": {
     "DefName": "FarmAnimalsWanderIn",
@@ -556,8 +556,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WandererJoin": {
     "DefName": "WandererJoin",
@@ -584,8 +584,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RefugeePodCrash": {
     "DefName": "RefugeePodCrash",
@@ -612,8 +612,8 @@
     "BaseChance": 1.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ThrumboPasses": {
     "DefName": "ThrumboPasses",
@@ -640,8 +640,8 @@
     "BaseChance": 0.7,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MeteoriteImpact": {
     "DefName": "MeteoriteImpact",
@@ -668,8 +668,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HerdMigration": {
     "DefName": "HerdMigration",
@@ -696,8 +696,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WildManWandersIn": {
     "DefName": "WildManWandersIn",
@@ -724,8 +724,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicDrone": {
     "DefName": "PsychicDrone",
@@ -752,8 +752,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ToxicFallout": {
     "DefName": "ToxicFallout",
@@ -780,8 +780,8 @@
     "BaseChance": 0.12,
     "EarliestDay": 60,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VolcanicWinter": {
     "DefName": "VolcanicWinter",
@@ -808,8 +808,8 @@
     "BaseChance": 0.08,
     "EarliestDay": 60,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HeatWave": {
     "DefName": "HeatWave",
@@ -836,8 +836,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ColdSnap": {
     "DefName": "ColdSnap",
@@ -864,8 +864,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Flashstorm": {
     "DefName": "Flashstorm",
@@ -892,8 +892,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShortCircuit": {
     "DefName": "ShortCircuit",
@@ -920,8 +920,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CropBlight": {
     "DefName": "CropBlight",
@@ -948,8 +948,8 @@
     "BaseChance": 0.3,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Alphabeavers": {
     "DefName": "Alphabeavers",
@@ -976,8 +976,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShipChunkDrop": {
     "DefName": "ShipChunkDrop",
@@ -1004,8 +1004,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OrbitalTraderArrival": {
     "DefName": "OrbitalTraderArrival",
@@ -1032,8 +1032,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "TraderCaravanArrival": {
     "DefName": "TraderCaravanArrival",
@@ -1060,8 +1060,8 @@
     "BaseChance": 4.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VisitorGroup": {
     "DefName": "VisitorGroup",
@@ -1088,8 +1088,8 @@
     "BaseChance": 4.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "TravelerGroup": {
     "DefName": "TravelerGroup",
@@ -1116,8 +1116,8 @@
     "BaseChance": 4.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GameEndedWanderersJoin": {
     "DefName": "GameEndedWanderersJoin",
@@ -1144,8 +1144,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Infestation": {
     "DefName": "Infestation",
@@ -1173,7 +1173,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ManhunterPack": {
     "DefName": "ManhunterPack",
@@ -1200,8 +1200,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DefoliatorShipPartCrash": {
     "DefName": "DefoliatorShipPartCrash",
@@ -1229,7 +1229,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicEmanatorShipPartCrash": {
     "DefName": "PsychicEmanatorShipPartCrash",
@@ -1257,7 +1257,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "AnimalInsanityMass": {
     "DefName": "AnimalInsanityMass",
@@ -1284,8 +1284,8 @@
     "BaseChance": 1.3,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "AnimalInsanitySingle": {
     "DefName": "AnimalInsanitySingle",
@@ -1312,8 +1312,8 @@
     "BaseChance": 5.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Eclipse": {
     "DefName": "Eclipse",
@@ -1340,8 +1340,8 @@
     "BaseChance": 1.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SolarFlare": {
     "DefName": "SolarFlare",
@@ -1368,8 +1368,8 @@
     "BaseChance": 1.3,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Aurora": {
     "DefName": "Aurora",
@@ -1396,8 +1396,8 @@
     "BaseChance": 1.2,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_Random": {
     "DefName": "GiveQuest_Random",
@@ -1424,8 +1424,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 2,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WandererJoinAbasia": {
     "DefName": "WandererJoinAbasia",
@@ -1452,8 +1452,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CaravanArrivalTributeCollector": {
     "DefName": "CaravanArrivalTributeCollector",
@@ -1480,8 +1480,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "AnimaTreeSpawn": {
     "DefName": "AnimaTreeSpawn",
@@ -1508,8 +1508,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_Intro_Wimp": {
     "DefName": "GiveQuest_Intro_Wimp",
@@ -1536,8 +1536,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_Intro_Deserter": {
     "DefName": "GiveQuest_Intro_Deserter",
@@ -1564,8 +1564,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ProblemCauser": {
     "DefName": "ProblemCauser",
@@ -1593,7 +1593,7 @@
     "EarliestDay": 20,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_Abasia": {
     "DefName": "Disease_Abasia",
@@ -1621,7 +1621,7 @@
     "EarliestDay": 0,
     "PointsScaleable": false,
     "MinThreatPoints": 300.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Disease_BloodRot": {
     "DefName": "Disease_BloodRot",
@@ -1649,7 +1649,7 @@
     "EarliestDay": 0,
     "PointsScaleable": false,
     "MinThreatPoints": 700.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_Beggars": {
     "DefName": "GiveQuest_Beggars",
@@ -1676,8 +1676,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_ReliquaryPilgrims": {
     "DefName": "GiveQuest_ReliquaryPilgrims",
@@ -1704,8 +1704,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GauranlenPodSpawn": {
     "DefName": "GauranlenPodSpawn",
@@ -1732,8 +1732,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Infestation_Jelly": {
     "DefName": "Infestation_Jelly",
@@ -1760,8 +1760,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WanderersSkylantern": {
     "DefName": "WanderersSkylantern",
@@ -1788,8 +1788,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_WorkSite": {
     "DefName": "GiveQuest_WorkSite",
@@ -1816,8 +1816,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_AncientComplex_Mechanitor": {
     "DefName": "GiveQuest_AncientComplex_Mechanitor",
@@ -1844,8 +1844,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RefugeePodCrash_Baby": {
     "DefName": "RefugeePodCrash_Baby",
@@ -1869,11 +1869,11 @@
     "IsRaidIncident": false,
     "IsDiseaseIncident": false,
     "IsQuestIncident": true,
-    "BaseChance": 0.0,
+    "BaseChance": 0.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PoluxTreeSpawn": {
     "DefName": "PoluxTreeSpawn",
@@ -1900,8 +1900,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "NoxiousHaze": {
     "DefName": "NoxiousHaze",
@@ -1928,8 +1928,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WastepackInfestation": {
     "DefName": "WastepackInfestation",
@@ -1956,8 +1956,8 @@
     "BaseChance": 0.01,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "UnnaturalDarkness": {
     "DefName": "UnnaturalDarkness",
@@ -1984,8 +1984,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 45,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DeathPall": {
     "DefName": "DeathPall",
@@ -2012,8 +2012,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MetalhorrorImplantation": {
     "DefName": "MetalhorrorImplantation",
@@ -2041,7 +2041,7 @@
     "EarliestDay": 30,
     "PointsScaleable": false,
     "MinThreatPoints": 300.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WarpedObelisk_Mutator": {
     "DefName": "WarpedObelisk_Mutator",
@@ -2068,8 +2068,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 50,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WarpedObelisk_Duplicator": {
     "DefName": "WarpedObelisk_Duplicator",
@@ -2096,8 +2096,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 50,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WarpedObelisk_Abductor": {
     "DefName": "WarpedObelisk_Abductor",
@@ -2124,8 +2124,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 50,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Nociosphere": {
     "DefName": "Nociosphere",
@@ -2152,8 +2152,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 45,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PitGate": {
     "DefName": "PitGate",
@@ -2181,7 +2181,7 @@
     "EarliestDay": 0,
     "PointsScaleable": false,
     "MinThreatPoints": 500.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "FleshmassHeart": {
     "DefName": "FleshmassHeart",
@@ -2208,8 +2208,8 @@
     "BaseChance": 0.75,
     "EarliestDay": 60,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CreepJoinerJoin": {
     "DefName": "CreepJoinerJoin",
@@ -2236,8 +2236,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 10,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "CreepJoinerJoin_Metalhorror": {
     "DefName": "CreepJoinerJoin_Metalhorror",
@@ -2264,8 +2264,8 @@
     "BaseChance": 0.05,
     "EarliestDay": 10,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BloodRain": {
     "DefName": "BloodRain",
@@ -2292,8 +2292,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 14,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MysteriousCargoUnnaturalCorpse": {
     "DefName": "MysteriousCargoUnnaturalCorpse",
@@ -2321,7 +2321,7 @@
     "EarliestDay": 10,
     "PointsScaleable": false,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MysteriousCargoCube": {
     "DefName": "MysteriousCargoCube",
@@ -2349,7 +2349,7 @@
     "EarliestDay": 10,
     "PointsScaleable": false,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MysteriousCargoRevenantSpine": {
     "DefName": "MysteriousCargoRevenantSpine",
@@ -2377,7 +2377,7 @@
     "EarliestDay": 10,
     "PointsScaleable": false,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_DistressCall": {
     "DefName": "GiveQuest_DistressCall",
@@ -2404,8 +2404,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 15,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RevenantEmergence": {
     "DefName": "RevenantEmergence",
@@ -2432,8 +2432,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "UnnaturalCorpseArrival": {
     "DefName": "UnnaturalCorpseArrival",
@@ -2460,8 +2460,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GoldenCubeArrival": {
     "DefName": "GoldenCubeArrival",
@@ -2488,8 +2488,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HarbingerTreeProvoked": {
     "DefName": "HarbingerTreeProvoked",
@@ -2516,8 +2516,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HarbingerTreeSpawn": {
     "DefName": "HarbingerTreeSpawn",
@@ -2544,8 +2544,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MonolithMigration": {
     "DefName": "MonolithMigration",
@@ -2572,8 +2572,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RefugeePodCrash_Ghoul": {
     "DefName": "RefugeePodCrash_Ghoul",
@@ -2600,8 +2600,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VoidCuriosity": {
     "DefName": "VoidCuriosity",
@@ -2628,8 +2628,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShamblerSwarm": {
     "DefName": "ShamblerSwarm",
@@ -2656,8 +2656,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShamblerSwarmAnimals": {
     "DefName": "ShamblerSwarmAnimals",
@@ -2684,8 +2684,8 @@
     "BaseChance": 0.25,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SmallShamblerSwarm": {
     "DefName": "SmallShamblerSwarm",
@@ -2712,8 +2712,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShamblerAssault": {
     "DefName": "ShamblerAssault",
@@ -2741,7 +2741,7 @@
     "EarliestDay": 20,
     "PointsScaleable": true,
     "MinThreatPoints": 250.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GhoulAttack": {
     "DefName": "GhoulAttack",
@@ -2768,8 +2768,8 @@
     "BaseChance": 0.2,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicRitualSiege": {
     "DefName": "PsychicRitualSiege",
@@ -2797,7 +2797,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HateChanters": {
     "DefName": "HateChanters",
@@ -2825,7 +2825,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "FrenziedAnimals": {
     "DefName": "FrenziedAnimals",
@@ -2852,8 +2852,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "FleshbeastAttack": {
     "DefName": "FleshbeastAttack",
@@ -2880,8 +2880,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 15,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GorehulkAssault": {
     "DefName": "GorehulkAssault",
@@ -2908,8 +2908,8 @@
     "BaseChance": 1.5,
     "EarliestDay": 15,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DevourerAssault": {
     "DefName": "DevourerAssault",
@@ -2937,7 +2937,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 350.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DevourerWaterAssault": {
     "DefName": "DevourerWaterAssault",
@@ -2965,7 +2965,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 500.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ChimeraAssault": {
     "DefName": "ChimeraAssault",
@@ -2993,7 +2993,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 300.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VolcanicAsh": {
     "DefName": "VolcanicAsh",
@@ -3020,8 +3020,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "LavaEmergence": {
     "DefName": "LavaEmergence",
@@ -3048,8 +3048,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "LavaFlow": {
     "DefName": "LavaFlow",
@@ -3076,8 +3076,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SeasonalFlooding": {
     "DefName": "SeasonalFlooding",
@@ -3104,8 +3104,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VolcanicDebris": {
     "DefName": "VolcanicDebris",
@@ -3132,8 +3132,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BoomshroomSprout": {
     "DefName": "BoomshroomSprout",
@@ -3160,8 +3160,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BioluminescentSpores": {
     "DefName": "BioluminescentSpores",
@@ -3188,8 +3188,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Drought": {
     "DefName": "Drought",
@@ -3216,8 +3216,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GillRot": {
     "DefName": "GillRot",
@@ -3244,8 +3244,8 @@
     "BaseChance": 0.15,
     "EarliestDay": 45,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OrbitalDebris": {
     "DefName": "OrbitalDebris",
@@ -3272,8 +3272,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_MechanoidSignal": {
     "DefName": "GiveQuest_MechanoidSignal",
@@ -3300,8 +3300,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VESWW_OrbitalBombardement": {
     "DefName": "VESWW_OrbitalBombardement",
@@ -3319,7 +3319,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Vanilla Storytellers Expanded - Winston Waves",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3328,8 +3328,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VESWW_FullMapFlashstorm": {
     "DefName": "VESWW_FullMapFlashstorm",
@@ -3347,7 +3347,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Vanilla Storytellers Expanded - Winston Waves",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3356,8 +3356,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VESWW_MeteorStorm": {
     "DefName": "VESWW_MeteorStorm",
@@ -3375,7 +3375,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Vanilla Storytellers Expanded - Winston Waves",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3384,8 +3384,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VSE_Reinforcements": {
     "DefName": "VSE_Reinforcements",
@@ -3412,8 +3412,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_AMA_DeepStrike": {
     "DefName": "OG_AMA_DeepStrike",
@@ -3431,7 +3431,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Armoury",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3441,7 +3441,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "UnknownCrashedShipPartCrash": {
     "DefName": "UnknownCrashedShipPartCrash",
@@ -3459,7 +3459,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Armoury",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3469,7 +3469,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 450.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "StrangerInBlackJoin": {
     "DefName": "StrangerInBlackJoin",
@@ -3496,8 +3496,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_OrbitalTraderArrival_Recruiter": {
     "DefName": "OG_OrbitalTraderArrival_Recruiter",
@@ -3515,7 +3515,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Armoury",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3524,8 +3524,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_OrbitalTraderArrival_Mercenary": {
     "DefName": "OG_OrbitalTraderArrival_Mercenary",
@@ -3543,7 +3543,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Armoury",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3552,8 +3552,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Chaos_Deamon_Daemonic_Infestation": {
     "DefName": "OG_Chaos_Deamon_Daemonic_Infestation",
@@ -3571,7 +3571,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3581,7 +3581,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Chaos_Deamon_Deamonic_Incursion": {
     "DefName": "OG_Chaos_Deamon_Deamonic_Incursion",
@@ -3599,7 +3599,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3609,7 +3609,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Tyranid_Infestation": {
     "DefName": "OG_Tyranid_Infestation",
@@ -3627,7 +3627,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3637,7 +3637,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 4000.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Warpstorm": {
     "DefName": "OG_Warpstorm",
@@ -3655,7 +3655,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3664,8 +3664,8 @@
     "BaseChance": 0.1,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Chaos_Deamon_Warpstorm_Deamonic": {
     "DefName": "OG_Chaos_Deamon_Warpstorm_Deamonic",
@@ -3683,7 +3683,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3692,8 +3692,8 @@
     "BaseChance": 0.1,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OGN_MonolithAppears": {
     "DefName": "OGN_MonolithAppears",
@@ -3711,7 +3711,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Mechanicus: Magos Xenobiologis",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3721,7 +3721,7 @@
     "EarliestDay": 90,
     "PointsScaleable": true,
     "MinThreatPoints": 1500.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OrkoidfungalSprout": {
     "DefName": "OrkoidfungalSprout",
@@ -3739,7 +3739,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Xenobiologis: Orkoids",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3748,8 +3748,8 @@
     "BaseChance": 0.35,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "StealthfungalSprout": {
     "DefName": "StealthfungalSprout",
@@ -3767,7 +3767,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Xenobiologis: Orkoids",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3776,8 +3776,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_Ork_Rok_Crash": {
     "DefName": "OG_Ork_Rok_Crash",
@@ -3795,7 +3795,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Xenobiologis: Orkoids",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3805,7 +3805,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "OG_SpaceHulk_PartCrash": {
     "DefName": "OG_SpaceHulk_PartCrash",
@@ -3823,7 +3823,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Xenobiologis: Orkoids",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3833,7 +3833,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 450.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BS_WomanInBlueJoin": {
     "DefName": "BS_WomanInBlueJoin",
@@ -3851,7 +3851,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Big and Small - Genes & More",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3860,8 +3860,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VPE_EltexMeteorite": {
     "DefName": "VPE_EltexMeteorite",
@@ -3888,8 +3888,8 @@
     "BaseChance": 0.05,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RaidEnemyGoesWrong": {
     "DefName": "RaidEnemyGoesWrong",
@@ -3907,7 +3907,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sometimes Raids Go Wrong",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3916,8 +3916,8 @@
     "BaseChance": 1.85,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "UGM_MischievousGeeseArrival": {
     "DefName": "UGM_MischievousGeeseArrival",
@@ -3935,7 +3935,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Untitled Goose Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -3944,8 +3944,8 @@
     "BaseChance": 0.75,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PrisonLabor_Revolt": {
     "DefName": "PrisonLabor_Revolt",
@@ -3963,7 +3963,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Prison Labor",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -3973,7 +3973,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 200.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PrisonLabor_ResocializationOffer": {
     "DefName": "PrisonLabor_ResocializationOffer",
@@ -3991,7 +3991,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Prison Labor",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4000,8 +4000,8 @@
     "BaseChance": 10.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PrisonLabor_Suicide": {
     "DefName": "PrisonLabor_Suicide",
@@ -4019,7 +4019,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Prison Labor",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4029,7 +4029,7 @@
     "EarliestDay": 0,
     "PointsScaleable": false,
     "MinThreatPoints": 500.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RansomDemand": {
     "DefName": "RansomDemand",
@@ -4056,8 +4056,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RaidFriendly": {
     "DefName": "RaidFriendly",
@@ -4084,8 +4084,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RaidEnemy": {
     "DefName": "RaidEnemy",
@@ -4112,8 +4112,8 @@
     "BaseChance": 7.4,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DeepDrillInfestation": {
     "DefName": "DeepDrillInfestation",
@@ -4140,8 +4140,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_EndGame_ShipEscape": {
     "DefName": "GiveQuest_EndGame_ShipEscape",
@@ -4168,8 +4168,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "MechCluster": {
     "DefName": "MechCluster",
@@ -4197,7 +4197,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_EndGame_RoyalAscent": {
     "DefName": "GiveQuest_EndGame_RoyalAscent",
@@ -4224,8 +4224,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_EndGame_ArchonexusVictory": {
     "DefName": "GiveQuest_EndGame_ArchonexusVictory",
@@ -4252,8 +4252,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SightstealerSwarm": {
     "DefName": "SightstealerSwarm",
@@ -4280,8 +4280,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "Revenant": {
     "DefName": "Revenant",
@@ -4309,7 +4309,7 @@
     "EarliestDay": 30,
     "PointsScaleable": false,
     "MinThreatPoints": 300.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SightstealerArrival": {
     "DefName": "SightstealerArrival",
@@ -4336,8 +4336,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "DroughtInitial": {
     "DefName": "DroughtInitial",
@@ -4364,8 +4364,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GiveQuest_OG_EndGame_WebwayEscape": {
     "DefName": "GiveQuest_OG_EndGame_WebwayEscape",
@@ -4383,7 +4383,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Adeptus Xenobiologis: Aeldari",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4392,8 +4392,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BMT_HagbloomSprout": {
     "DefName": "BMT_HagbloomSprout",
@@ -4411,7 +4411,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Biomes! Polluted Lands",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4420,8 +4420,8 @@
     "BaseChance": 1.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BMT_BunkerBugPasses": {
     "DefName": "BMT_BunkerBugPasses",
@@ -4439,7 +4439,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Biomes! Polluted Lands",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4448,8 +4448,8 @@
     "BaseChance": 0.7,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "BMT_Disease_Mutapox": {
     "DefName": "BMT_Disease_Mutapox",
@@ -4467,7 +4467,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Biomes! Polluted Lands",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4476,8 +4476,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HyperLightningStorm": {
     "DefName": "HyperLightningStorm",
@@ -4495,7 +4495,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "(RD)ArchotechLightningTower",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4504,8 +4504,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "TraderShipsArrival": {
     "DefName": "TraderShipsArrival",
@@ -4523,7 +4523,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Trader ships",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4532,8 +4532,8 @@
     "BaseChance": 3.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "TraderShipsCrash": {
     "DefName": "TraderShipsCrash",
@@ -4551,7 +4551,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Trader ships",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4560,8 +4560,8 @@
     "BaseChance": 0.05,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VME_JunkChunkDrop": {
     "DefName": "VME_JunkChunkDrop",
@@ -4588,8 +4588,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RotR_MeteorShower": {
     "DefName": "RotR_MeteorShower",
@@ -4607,7 +4607,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Romance On The Rim",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4616,8 +4616,8 @@
     "BaseChance": 0.05,
     "EarliestDay": 30,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "SmallAmbrosiaSprout": {
     "DefName": "SmallAmbrosiaSprout",
@@ -4635,7 +4635,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "More Ritual Rewards (1.4+)",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4644,8 +4644,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ShipCrashSW": {
     "DefName": "ShipCrashSW",
@@ -4663,7 +4663,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4672,8 +4672,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 50,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RaidOnArrivalSW": {
     "DefName": "RaidOnArrivalSW",
@@ -4691,7 +4691,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4700,8 +4700,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ThrumboSightingSW": {
     "DefName": "ThrumboSightingSW",
@@ -4719,7 +4719,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4728,8 +4728,8 @@
     "BaseChance": 0.6,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HuntingPartyArrivalSW": {
     "DefName": "HuntingPartyArrivalSW",
@@ -4747,7 +4747,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4756,8 +4756,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "QuestDoctorRequestSW": {
     "DefName": "QuestDoctorRequestSW",
@@ -4775,7 +4775,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4784,8 +4784,8 @@
     "BaseChance": 0.35,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicEmitterActivationSW": {
     "DefName": "PsychicEmitterActivationSW",
@@ -4803,7 +4803,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4812,8 +4812,8 @@
     "BaseChance": 1.2,
     "EarliestDay": 30,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "PsychicEmitterAnimalInsanitySW": {
     "DefName": "PsychicEmitterAnimalInsanitySW",
@@ -4831,7 +4831,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4840,8 +4840,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "TradeFairSW": {
     "DefName": "TradeFairSW",
@@ -4859,7 +4859,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4868,8 +4868,8 @@
     "BaseChance": 0.25,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "InsectHiveDropSW": {
     "DefName": "InsectHiveDropSW",
@@ -4887,7 +4887,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -4897,7 +4897,7 @@
     "EarliestDay": 30,
     "PointsScaleable": true,
     "MinThreatPoints": 900.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "HuntingLodgeOppSW": {
     "DefName": "HuntingLodgeOppSW",
@@ -4915,7 +4915,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4924,8 +4924,8 @@
     "BaseChance": 0.8,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "WeaponsCachePodCrashSW": {
     "DefName": "WeaponsCachePodCrashSW",
@@ -4943,7 +4943,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Sparkling Worlds - Full Mod",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": false,
@@ -4952,8 +4952,8 @@
     "BaseChance": 0.25,
     "EarliestDay": 60,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VSIE_OneNightStand": {
     "DefName": "VSIE_OneNightStand",
@@ -4980,8 +4980,8 @@
     "BaseChance": 0.01,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "GR_ManhunterMonstrosities": {
     "DefName": "GR_ManhunterMonstrosities",
@@ -4999,7 +4999,7 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Vanilla Genetics Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1,
     "IsWeatherIncident": false,
     "IsRaidIncident": true,
@@ -5008,8 +5008,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_WandererJoinsTraitor": {
     "DefName": "VEE_WandererJoinsTraitor",
@@ -5036,8 +5036,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Drought": {
     "DefName": "VEE_Drought",
@@ -5064,8 +5064,8 @@
     "BaseChance": 0.15,
     "EarliestDay": 60,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_SpaceBattle": {
     "DefName": "VEE_SpaceBattle",
@@ -5092,8 +5092,8 @@
     "BaseChance": 0.3,
     "EarliestDay": 45,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_MeteoriteShower": {
     "DefName": "VEE_MeteoriteShower",
@@ -5120,8 +5120,8 @@
     "BaseChance": 0.4,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_AnimalPodCrash": {
     "DefName": "VEE_AnimalPodCrash",
@@ -5148,8 +5148,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_ShuttleCrash": {
     "DefName": "VEE_ShuttleCrash",
@@ -5176,8 +5176,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Earthquake": {
     "DefName": "VEE_Earthquake",
@@ -5204,8 +5204,8 @@
     "BaseChance": 0.3,
     "EarliestDay": 30,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Cargopodsweapons": {
     "DefName": "VEE_Cargopodsweapons",
@@ -5232,8 +5232,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 5,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Cargopodsapparel": {
     "DefName": "VEE_Cargopodsapparel",
@@ -5260,8 +5260,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 5,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_CaravanAnimalsWanderIn": {
     "DefName": "VEE_CaravanAnimalsWanderIn",
@@ -5288,8 +5288,8 @@
     "BaseChance": 0.8,
     "EarliestDay": 10,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_CropSprout": {
     "DefName": "VEE_CropSprout",
@@ -5316,8 +5316,8 @@
     "BaseChance": 0.35,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_BattleAnimalsWanderIn": {
     "DefName": "VEE_BattleAnimalsWanderIn",
@@ -5344,8 +5344,8 @@
     "BaseChance": 0.25,
     "EarliestDay": 15,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_WildMenWanderIn": {
     "DefName": "VEE_WildMenWanderIn",
@@ -5372,8 +5372,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 30,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_HuntingParty": {
     "DefName": "VEE_HuntingParty",
@@ -5400,8 +5400,8 @@
     "BaseChance": 0.45,
     "EarliestDay": 5,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "RaidEnemyPurple": {
     "DefName": "RaidEnemyPurple",
@@ -5428,8 +5428,8 @@
     "BaseChance": 3.5,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "ManhunterPackPurple": {
     "DefName": "ManhunterPackPurple",
@@ -5456,8 +5456,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "AnimalInsanityMassPurple": {
     "DefName": "AnimalInsanityMassPurple",
@@ -5484,8 +5484,8 @@
     "BaseChance": 3.3,
     "EarliestDay": 0,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_IceAge": {
     "DefName": "VEE_IceAge",
@@ -5512,8 +5512,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_GlobalWarming": {
     "DefName": "VEE_GlobalWarming",
@@ -5540,8 +5540,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_PsychicRain": {
     "DefName": "VEE_PsychicRain",
@@ -5568,8 +5568,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 1800,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_LongNight": {
     "DefName": "VEE_LongNight",
@@ -5596,8 +5596,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_PsychicBloom": {
     "DefName": "VEE_PsychicBloom",
@@ -5624,8 +5624,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_ManhunterSingleArrival": {
     "DefName": "VEE_ManhunterSingleArrival",
@@ -5652,8 +5652,8 @@
     "BaseChance": 2.0,
     "EarliestDay": 5,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Crashlanded": {
     "DefName": "VEE_Crashlanded",
@@ -5680,8 +5680,8 @@
     "BaseChance": 0.35,
     "EarliestDay": 10,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_PsychicStimulation": {
     "DefName": "VEE_PsychicStimulation",
@@ -5708,8 +5708,8 @@
     "BaseChance": 0.8,
     "EarliestDay": 20,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_PsychicOverdrive": {
     "DefName": "VEE_PsychicOverdrive",
@@ -5736,8 +5736,8 @@
     "BaseChance": 0.8,
     "EarliestDay": 20,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_PsychicHum": {
     "DefName": "VEE_PsychicHum",
@@ -5764,8 +5764,8 @@
     "BaseChance": 0.5,
     "EarliestDay": 20,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_VisitorGroupRaid": {
     "DefName": "VEE_VisitorGroupRaid",
@@ -5792,8 +5792,8 @@
     "BaseChance": 0.55,
     "EarliestDay": 30,
     "PointsScaleable": true,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "InfestationPurple": {
     "DefName": "InfestationPurple",
@@ -5821,7 +5821,7 @@
     "EarliestDay": 0,
     "PointsScaleable": true,
     "MinThreatPoints": 400.0,
-    "MaxThreatPoints": 3.40282347E+38
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_WhiteoutRefugees": {
     "DefName": "VEE_WhiteoutRefugees",
@@ -5848,8 +5848,8 @@
     "BaseChance": 0.0,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Whiteout": {
     "DefName": "VEE_Whiteout",
@@ -5876,8 +5876,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VEE_Scorch": {
     "DefName": "VEE_Scorch",
@@ -5904,8 +5904,8 @@
     "BaseChance": 0.04,
     "EarliestDay": 180,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   },
   "VESWW_ToxicFallout": {
     "DefName": "VESWW_ToxicFallout",
@@ -5923,6 +5923,230 @@
     "CooldownDays": 0,
     "UsesPerCooldownPeriod": 1,
     "ModSource": "Vanilla Storytellers Expanded - Winston Waves",
+    "modactive": false,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VFEM_PillageRaid": {
+    "DefName": "VFEM_PillageRaid",
+    "Label": "raid",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_PillageRaid",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 958,
+    "KarmaType": "Doom",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Factions Expanded - Medieval 2",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.3,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_Alphabeavers": {
+    "DefName": "VEE_Alphabeavers",
+    "Label": "alphabeavers",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_Alphabeavers_MutatorLocked",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.5,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_MigratoryHerds": {
+    "DefName": "VEE_MigratoryHerds",
+    "Label": "herd migration",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_HerdMigration_MutatorLocked",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 1.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_Infestation": {
+    "DefName": "VEE_Infestation",
+    "Label": "infestation",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_Infestation_MutatorLocked",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 1341,
+    "KarmaType": "Doom",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 2.7,
+    "EarliestDay": 0,
+    "PointsScaleable": true,
+    "MinThreatPoints": 400.0,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_TornadoAlley": {
+    "DefName": "VEE_TornadoAlley",
+    "Label": "tornado",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_Tornado_MutatorLocked",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 958,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 1.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_FertileRains": {
+    "DefName": "VEE_FertileRains",
+    "Label": "fertile rains",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_FertileRains_MutatorLocked",
+    "CategoryName": "Misc",
+    "BaseCost": 342,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 2.0,
+    "EarliestDay": 1,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_Aurora": {
+    "DefName": "VEE_Aurora",
+    "Label": "aurora",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_FrequentAurora",
+    "CategoryName": "Misc",
+    "BaseCost": 342,
+    "KarmaType": "Good",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 3.6,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "VEE_TidalFloodingIncident": {
+    "DefName": "VEE_TidalFloodingIncident",
+    "Label": "tidal flooding",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_TidalFlooding",
+    "CategoryName": "Misc",
+    "BaseCost": 475,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
     "Version": 1,
     "IsWeatherIncident": false,
@@ -5932,7 +6156,651 @@
     "BaseChance": 0.0,
     "EarliestDay": 0,
     "PointsScaleable": false,
-    "MinThreatPoints": -3.40282347E+38,
-    "MaxThreatPoints": 3.40282347E+38
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "OWD_incident_SpawnNecroticObelisk": {
+    "DefName": "OWD_incident_SpawnNecroticObelisk",
+    "Label": "Huge Void Portal",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_SpawnNecroticObelisk",
+    "CategoryName": "Misc",
+    "BaseCost": 475,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "One with Death",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_GoldiloxPasses": {
+    "DefName": "DA_GoldiloxPasses",
+    "Label": "goldilox pass",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_GoldiloxPasses",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.7,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_HibernatingTroll": {
+    "DefName": "DA_HibernatingTroll",
+    "Label": "suspicious stone",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_SpawnThing",
+    "CategoryName": "ThreatSmall",
+    "BaseCost": 958,
+    "KarmaType": "Good",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.3,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_MigratingRockTroll": {
+    "DefName": "DA_MigratingRockTroll",
+    "Label": "rock troll emergence",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "ThreatSmall",
+    "BaseCost": 958,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.3,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_TrollOutbreak_Incident": {
+    "DefName": "DA_TrollOutbreak_Incident",
+    "Label": "pale scourge",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_TrollOutbreak",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 958,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.5,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": 300.0,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_TrollBurrow_Incident": {
+    "DefName": "DA_TrollBurrow_Incident",
+    "Label": "troll burrow",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_TrollBurrowsErupts",
+    "CategoryName": "ThreatSmall",
+    "BaseCost": 958,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.75,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": 300.0,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_TrollWander_Incident": {
+    "DefName": "DA_TrollWander_Incident",
+    "Label": "hungry trolls",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_TrollsWander",
+    "CategoryName": "ThreatSmall",
+    "BaseCost": 1800,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.0,
+    "EarliestDay": 0,
+    "PointsScaleable": true,
+    "MinThreatPoints": 150.0,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_BaskarArrival": {
+    "DefName": "DA_BaskarArrival",
+    "Label": null,
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "ThreatSmall",
+    "BaseCost": 958,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.5,
+    "EarliestDay": 60,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_SnaptoadSpawn": {
+    "DefName": "DA_SnaptoadSpawn",
+    "Label": "snaptoad sighting",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.6,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_SnaptoadFrogletSpawn": {
+    "DefName": "DA_SnaptoadFrogletSpawn",
+    "Label": "snaptoad froglet sighting",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.6,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_IroncasketBeetleSpawn": {
+    "DefName": "DA_IroncasketBeetleSpawn",
+    "Label": "ironcasket beetle spawn",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.4,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_LeviathanSpawn": {
+    "DefName": "DA_LeviathanSpawn",
+    "Label": "leviathan sighting",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.3,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_LeviathanSpawnNest": {
+    "DefName": "DA_LeviathanSpawnNest",
+    "Label": "leviathan sighting",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.4,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "DA_SilveryMoleSpawn": {
+    "DefName": "DA_SilveryMoleSpawn",
+    "Label": "silvery mole spawn",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_MigratingAnimals",
+    "CategoryName": "Misc",
+    "BaseCost": 684,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Dark Ages : Beasts and Monsters",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 0.4,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "Isekai_HuntSpawn": {
+    "DefName": "Isekai_HuntSpawn",
+    "Label": "isekai hunt",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_IsekaiHunt",
+    "CategoryName": "GiveQuest",
+    "BaseCost": 616,
+    "KarmaType": "Good",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 10,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "ISEKAI RPG LEVELING",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": true,
+    "BaseChance": 0.1,
+    "EarliestDay": 3,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "Isekai_WorldBossSpawn": {
+    "DefName": "Isekai_WorldBossSpawn",
+    "Label": "world boss sighting",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_WorldBoss",
+    "CategoryName": "GiveQuest",
+    "BaseCost": 308,
+    "KarmaType": "Good",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 10,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "ISEKAI RPG LEVELING",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": true,
+    "BaseChance": 8.0,
+    "EarliestDay": 7,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "ShashlichnikCaveRaid": {
+    "DefName": "ShashlichnikCaveRaid",
+    "Label": "enemy raid",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_CaveRaid",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 1341,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Deep And Deeper",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 4.0,
+    "EarliestDay": 0,
+    "PointsScaleable": true,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "ShashlichnikCaveInfestation": {
+    "DefName": "ShashlichnikCaveInfestation",
+    "Label": "infestation",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_CaveInfestation",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 1341,
+    "KarmaType": "Doom",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Deep And Deeper",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 2.7,
+    "EarliestDay": 0,
+    "PointsScaleable": true,
+    "MinThreatPoints": 180.0,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "ShashlichnikWandererJoin_FallRoof": {
+    "DefName": "ShashlichnikWandererJoin_FallRoof",
+    "Label": "join",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_GiveQuest",
+    "CategoryName": "Misc",
+    "BaseCost": 362,
+    "KarmaType": "Good",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 10,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Deep And Deeper",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": true,
+    "BaseChance": 1.7,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "ShashlichnikInterestHint": {
+    "DefName": "ShashlichnikInterestHint",
+    "Label": "strange noise",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_InterestHint",
+    "CategoryName": "Misc",
+    "BaseCost": 342,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Deep And Deeper",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 10.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "ShashlichnikCaveToxGas": {
+    "DefName": "ShashlichnikCaveToxGas",
+    "Label": "tox gas",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_CaveToxGas",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 479,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Deep And Deeper",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 2.6,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "CBC_Incident": {
+    "DefName": "CBC_Incident",
+    "Label": "come back",
+    "Description": null,
+    "WorkerClassName": "IncidentWork_ComeBack",
+    "CategoryName": "Misc",
+    "BaseCost": 342,
+    "KarmaType": "Neutral",
+    "EventCap": 2,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 1,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "I will be back",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": false,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 250.0,
+    "EarliestDay": 0,
+    "PointsScaleable": false,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
+  },
+  "AO_ShaftAbseiling": {
+    "DefName": "AO_ShaftAbseiling",
+    "Label": "shaft abseiling assault",
+    "Description": null,
+    "WorkerClassName": "IncidentWorker_ShaftAbseiling",
+    "CategoryName": "ThreatBig",
+    "BaseCost": 1341,
+    "KarmaType": "Bad",
+    "EventCap": 1,
+    "Enabled": false,
+    "DisabledReason": "Auto-disabled: Mod event (enable manually if desired)",
+    "ShouldBeInStore": true,
+    "IsAvailableForCommands": true,
+    "CooldownDays": 7,
+    "UsesPerCooldownPeriod": 1,
+    "ModSource": "Atmosphere Overhaul",
+    "modactive": true,
+    "Version": 1,
+    "IsWeatherIncident": false,
+    "IsRaidIncident": true,
+    "IsDiseaseIncident": false,
+    "IsQuestIncident": false,
+    "BaseChance": 5.0,
+    "EarliestDay": 0,
+    "PointsScaleable": true,
+    "MinThreatPoints": -3.4028235E+38,
+    "MaxThreatPoints": 3.4028235E+38
   }
 }
