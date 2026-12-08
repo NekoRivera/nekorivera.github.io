@@ -1,7 +1,13 @@
 {
-  "exportedAt": "2026-12-05T02:15:55.3218072Z",
-  "totalActiveMods": 96,
+  "exportedAt": "2026-12-08T16:42:55.9214640Z",
+  "totalActiveMods": 107,
   "mods": [
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Personal Storage",
+      "steamId": "3790491147",
+      "version": "1.0.0"
+    },
     {
       "author": "Captolamia",
       "name": "[CAP] RICS Research Vote",
@@ -12,7 +18,7 @@
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.57.0"
+      "version": "1.58.0"
     },
     {
       "author": "FrozenSnowFox",
@@ -54,7 +60,7 @@
       "author": "Zaljerem",
       "name": "[SYR] Processor Framework - Legacy Edition",
       "steamId": "3818640415",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "author": "Soul, Phaneron, Bradson",
@@ -103,6 +109,42 @@
       "name": "Atmosphere Overhaul",
       "steamId": "3830470974",
       "version": null
+    },
+    {
+      "author": "梦境触感",
+      "name": "Auto Ability",
+      "steamId": "3578731212",
+      "version": null
+    },
+    {
+      "author": "rabiosus",
+      "name": "Auto Analyze",
+      "steamId": "3642530169",
+      "version": null
+    },
+    {
+      "author": "Linnun",
+      "name": "Auto-Cast Specialist Commands",
+      "steamId": "3459647882",
+      "version": null
+    },
+    {
+      "author": "Lecht",
+      "name": "Auto-repair On",
+      "steamId": "3312319778",
+      "version": "1.0"
+    },
+    {
+      "author": "Ben",
+      "name": "Automatic Night Owl",
+      "steamId": "2056012179",
+      "version": null
+    },
+    {
+      "author": "NetzachSloth, Toby",
+      "name": "Better autocasting for Vanilla Psycasts Expanded",
+      "steamId": "3199585285",
+      "version": "9.0.0.4"
     },
     {
       "author": "RedMattis",
@@ -243,6 +285,12 @@
       "version": null
     },
     {
+      "author": "Jaxe",
+      "name": "Interaction Bubbles",
+      "steamId": "1516158345",
+      "version": null
+    },
+    {
       "author": "Jelly Creative",
       "name": "ISEKAI RPG LEVELING",
       "steamId": "3657580708",
@@ -261,6 +309,12 @@
       "version": null
     },
     {
+      "author": "keyz182",
+      "name": "Keyz' Allow Utilities",
+      "steamId": "3524716849",
+      "version": "1.8.0"
+    },
+    {
       "author": "m00nl1ght",
       "name": "Map Preview",
       "steamId": "2800857642",
@@ -276,6 +330,12 @@
       "author": "Gerrymon",
       "name": "Medieval Coastal Outfits",
       "steamId": "3483685923",
+      "version": null
+    },
+    {
+      "author": "TheMiggiestMig",
+      "name": "MigCorp - Skiptech",
+      "steamId": "3626074566",
       "version": null
     },
     {
@@ -366,6 +426,12 @@
       "author": "Jaxe",
       "name": "RimHUD",
       "steamId": "1508850027",
+      "version": null
+    },
+    {
+      "author": "kanboru",
+      "name": "Rimworld Interactive Chat Service - Addon",
+      "steamId": "3760183125",
       "version": null
     },
     {
